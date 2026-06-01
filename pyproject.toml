@@ -103,7 +103,7 @@ nanotron = [
   "tensorboardX"
 ]
 tensorboardX = ["tensorboardX"]
-vllm = ["vllm", "ray", "more_itertools", "numpy<2.3"]  # numba (used by vLLM) currently requires NumPy<=2.2
+vllm = ["vllm==0.15", "ray", "more_itertools", "numpy<2.3"]  # numba (used by vLLM) currently requires NumPy<=2.2
 sglang = ["sglang"]
 quality = ["ruff>=v0.11.0","pre-commit"]
 tests = ["pytest>=7.4.0","deepdiff","pip>=25.2"]
